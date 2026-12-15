@@ -1,0 +1,12 @@
+{
+  "certifier_design": "Certificado BAISH opción 1",
+  "background": "fondo-opcion-1.png",
+  "paper": "A4, Landscape",
+  "units": "top, left and width are percentages of the page; font_size is the editor's size field",
+  "fields": [
+    {"attribute": "Recipient Name", "tag": "[recipient.name]", "top": 39.3993, "left": 10.0, "width": 80.0, "font": "DM Sans", "weight": "Regular", "font_size": 40, "color": "#1C0060", "align": "center"},
+    {"attribute": "Credential Template Name", "tag": "[group.name]", "top": 57.9522, "left": 30.0004, "width": 40.0, "font": "DM Sans", "weight": "Regular", "font_size": 20, "color": "#1C0060", "align": "center"},
+    {"attribute": "dates (custom, Text)", "tag": "[custom.dates]", "top": 65.5669, "left": 46.2698, "width": 40.0, "font": "DM Sans", "weight": "Regular", "font_size": 20, "color": "#1C0060", "align": "left"},
+    {"attribute": "Issue Date", "tag": "[certificate.issued_on]", "top": 81.4722, "left": 38.2695, "width": 40.0, "font": "DM Sans", "weight": "Regular", "font_size": 14, "color": "#1C0060", "align": "center"}
+  ]
+}

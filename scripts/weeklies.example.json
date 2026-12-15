@@ -1,0 +1,23 @@
+[
+  {
+    "nombre": "Weekly miércoles",
+    "dia": 2,
+    "dia_nombre": "miércoles",
+    "hora": "12:00",
+    "aviso_min": 30,
+    "personas": [
+      {
+        "nombre": "Persona 1",
+        "slack": "<SLACK_USER_ID>"
+      },
+      {
+        "nombre": "Persona 2",
+        "slack": "<SLACK_USER_ID>"
+      },
+      {
+        "nombre": "Persona 3",
+        "slack": "<SLACK_USER_ID>"
+      }
+    ]
+  }
+]
