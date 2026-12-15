@@ -2,8 +2,6 @@
 
 [BAISH](https://baish.com.ar) is an AI safety hub in Buenos Aires. This repository holds the [Claude Code](https://claude.com/claude-code) skills and scripts the BAISH courses team uses to run its courses: preparing and processing recurring meetings, setting up new course editions, onboarding people, and triaging applicants.
 
-The skills are written in Spanish, as they are used internally. Identifiers and personal data were removed for publication: names are replaced by roles (for example "the course owner"), and Slack, Notion, Google and Airtable IDs, emails, absolute paths and amounts appear as placeholders such as `<NOTION_ID>`, `<SLACK_USER_ID>` or `<REPO_ROOT>`. The skills reference internal documents and workspaces that are not included, so they are a reference for how the workflows are built, not a drop-in install.
-
 ## Skills (`skills/`)
 
 | Skill | What it does |
