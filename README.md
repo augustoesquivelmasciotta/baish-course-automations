@@ -1,6 +1,6 @@
 # BAISH course automations
 
-[BAISH](https://baish.com.ar) is an AI safety hub in Buenos Aires. This repository holds the [Claude Code](https://claude.com/claude-code) skills and scripts the BAISH courses team uses to run its courses: preparing and processing recurring meetings, setting up new course editions, onboarding people, triaging applicants and reporting.
+[BAISH](https://baish.com.ar) is an AI safety hub in Buenos Aires. This repository holds the [Claude Code](https://claude.com/claude-code) skills and scripts the BAISH courses team uses to run its courses: preparing and processing recurring meetings, setting up new course editions, onboarding people, and triaging applicants.
 
 The skills are written in Spanish, as they are used internally. Identifiers and personal data were removed for publication: names are replaced by roles (for example "the course owner"), and Slack, Notion, Google and Airtable IDs, emails, absolute paths and amounts appear as placeholders such as `<NOTION_ID>`, `<SLACK_USER_ID>` or `<REPO_ROOT>`. The skills reference internal documents and workspaces that are not included, so they are a reference for how the workflows are built, not a drop-in install.
 
@@ -16,7 +16,6 @@ The skills are written in Spanish, as they are used internally. Identifiers and 
 | `onboarding` | Onboards a new team member: accounts and access, a shared Notion onboarding page and the messages to send. |
 | `triage-governance-applicants` | Scores and ranks course applicants with a rubric and an availability poll, with scripts that prepare the data. |
 | `asesoria-carrera` | Gives career advice in AI safety and governance for course participants, based on a framework of paths and next steps. |
-| `informe-mensual` | Builds the monthly activity report from time tracking, repos and meetings, and carries it through review to the invoice. |
 
 ## Scripts (`scripts/`)
 
